@@ -1,0 +1,16 @@
+# Dataset files - too large for GitHub
+creditcard.csv
+creditcardnew.csv
+*.csv
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
